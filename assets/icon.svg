@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="#6364F0"/>
+  <g transform="translate(128, 120)">
+    <!-- Outer shield (white) -->
+    <path d="M-70 -65 Q-70 -75, -60 -80 L0 -85 L60 -80 Q70 -75, 70 -65 L70 10 Q70 50, 0 85 Q-70 50, -70 10 Z" fill="white"/>
+    <!-- Inner shield (brand color) -->
+    <path d="M-50 -50 Q-50 -58, -42 -62 L0 -66 L42 -62 Q50 -58, 50 -50 L50 5 Q50 35, 0 60 Q-50 35, -50 5 Z" fill="#6364F0"/>
+    <!-- Checkmark -->
+    <polyline points="-22,5 -5,25 30,-20" fill="none" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
