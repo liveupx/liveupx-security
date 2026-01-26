@@ -13,13 +13,12 @@
 ---
 
 ## 📋 Table of Contents
-
+- [Screenshots](#-screenshots)
 - [Features](#-features)
 - [Requirements](#-requirements)
 - [Installation](#-installation)
 - [Configuration](#-configuration)
 - [Usage Guide](#-usage-guide)
-- [Screenshots](#-screenshots)
 - [Hooks & Filters](#-hooks--filters)
 - [Database Tables](#-database-tables)
 - [Contributing](#-contributing)
@@ -253,28 +252,6 @@ Whitelisted IPs bypass all security checks:
 2. View all security events with timestamps
 3. Use pagination to browse older entries
 4. Click **Clear Log** to remove all entries
-
----
-
-## 📸 Screenshots
-
-### Dashboard
-![Dashboard](img/1.png)
-
-### Security
-![Security Settings](img/2.png)
-
-### Login Security
-![Login Security](img/3.png)
-
-### Firewall & .htaccess Manager
-![Firewall & .htaccess Manager](img/4.png)
-
-### IP Manager
-![IP Manager](img/5.png)
-
-### Security Activity Log
-![Security Activity Log](img/6.png)
 
 ---
 
