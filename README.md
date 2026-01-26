@@ -1,4 +1,4 @@
-# Liveupx Security by Liveupx.com | <a href="https://xhost.live"><strong>⚡ Running on xHost</strong></a>
+# Liveupx Security by Liveupx.com | <a href="https://xhost.live"><strong>Running on xHost ⚡ </strong></a>
 
 ![WordPress Plugin Version](https://img.shields.io/badge/version-1.5.0-blue.svg)
 ![WordPress Tested](https://img.shields.io/badge/WordPress-6.7%20tested-green.svg)
@@ -31,6 +31,40 @@
 - [Credits](#-credits)
 
 ---
+
+📸 Screenshots
+<table>
+  <tr>
+    <td width="50%">
+      <img src="assets/screenshot-1.png" alt="Security Dashboard">
+      <p align="center"><strong>Security Dashboard</strong><br>Overview with security score & quick stats</p>
+    </td>
+    <td width="50%">
+      <img src="assets/screenshot-2.png" alt="Settings Page">
+      <p align="center"><strong>Settings Page</strong><br>Configure all security features</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="assets/screenshot-3.png" alt="Login Lockouts">
+      <p align="center"><strong>Login Lockouts</strong><br>Monitor failed login attempts</p>
+    </td>
+    <td width="50%">
+      <img src="assets/screenshot-4.png" alt="Firewall Status">
+      <p align="center"><strong>Firewall & .htaccess</strong><br>Server-level protection</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="assets/screenshot-5.png" alt="IP Manager">
+      <p align="center"><strong>IP Manager</strong><br>Block & whitelist IP addresses</p>
+    </td>
+    <td width="50%">
+      <img src="assets/screenshot-6.png" alt="Activity Log">
+      <p align="center"><strong>Activity Log</strong><br>Track all security events</p>
+    </td>
+  </tr>
+</table>
 
 ## ✨ Features
 
