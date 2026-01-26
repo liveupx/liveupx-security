@@ -1,4 +1,4 @@
-# Liveupx Security by Liveupx.com
+# Liveupx Security by Liveupx.com | <a href="https://xhost.live"><strong>⚡ Running on xHost</strong></a>
 
 ![WordPress Plugin Version](https://img.shields.io/badge/version-1.5.0-blue.svg)
 ![WordPress Tested](https://img.shields.io/badge/WordPress-6.7%20tested-green.svg)
